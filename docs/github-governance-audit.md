@@ -142,9 +142,17 @@ cd alphafde
 - 描述：一句话、平实，去掉 🚀/⚡ 等装饰性 Emoji 与营销腔。
 - Homepage：无独立演示站的统一 `https://alphafde.cn`；已有真实在线地址的保留（McVibe）。
 - Topics：自有公开仓库统一加 `alphafde`，再按品类补 `ai-agent`、`mcp`、`api-gateway` 等。
-- 账号 `blog` 字段：目标为 `https://alphafde.cn`（见下方执行记录；若 token 缺少 `user` scope 会如实记录报错，不绕过）。
+- 账号 `blog` 字段：目标为 `https://alphafde.cn`（见下方执行记录）。
 
-> 具体生效结果见本 PR 描述与 `docs/github-metadata-backup-20261129.json` 对照。
+### 执行结果（2026-11-29）
+
+- **16 个自有仓库已更新成功**（15 公开 + `alpha-web` 私有）：`alphafde`、`antigravity-agent-protocol`、`agy2api`、`raccoon2api`、`dumate2api`、`qwenwork2api`、`watcha-wechat-miniapp`、`mcvibe`、`minimax-abab-drama`、`genai-open-agent`、`zhipu-autoglm-agent`、`coze-skills-agent`、`AlphaFDE-Studio`、`suks-suzhou-inspectai`、`alpha-gtm`、`alpha-web`。均通过 `gh repo edit --description --homepage` + `gh api -X PUT repos/.../topics` 完成。
+- **账号 `blog` 字段 PATCH 失败**：`PATCH /user` 返回 HTTP 404，错误原文为
+  `This API operation needs the "user" scope. To request it, run: gh auth refresh -h github.com -s user`。
+  当前 token scopes 为 `delete_repo, gist, read:org, repo, workflow`，缺少 `user`。按要求**如实记录、未绕过**。恢复方式（二选一）：
+  1. 主人执行 `gh auth refresh -h github.com -s user` 后重跑 `gh api -X PATCH user -f blog="https://alphafde.cn"`；
+  2. 直接在 GitHub → Settings → Public profile → Website 填 `https://alphafde.cn`。
+- 回滚：以 `github-metadata-backup-20261129.json` 中的旧值逐项 `gh repo edit` / `gh api -X PUT .../topics` 还原。
 
 ---
 

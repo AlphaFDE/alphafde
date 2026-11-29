@@ -1,0 +1,226 @@
+{
+  "note": "Pre-change snapshot captured before 2026-11-29 metadata edits. Do not edit by hand.",
+  "generated_at": "2026-11-28T17:26:32.720822+00:00",
+  "owner": "AlphaFDE",
+  "user": {
+    "login": "AlphaFDE",
+    "id": 230277249,
+    "node_id": "U_kgDODbnAgQ",
+    "avatar_url": "https://avatars.githubusercontent.com/u/230277249?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/AlphaFDE",
+    "html_url": "https://github.com/AlphaFDE",
+    "followers_url": "https://api.github.com/users/AlphaFDE/followers",
+    "following_url": "https://api.github.com/users/AlphaFDE/following{/other_user}",
+    "gists_url": "https://api.github.com/users/AlphaFDE/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/AlphaFDE/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/AlphaFDE/subscriptions",
+    "organizations_url": "https://api.github.com/users/AlphaFDE/orgs",
+    "repos_url": "https://api.github.com/users/AlphaFDE/repos",
+    "events_url": "https://api.github.com/users/AlphaFDE/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/AlphaFDE/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false,
+    "name": "ChenPaiTeng",
+    "company": null,
+    "blog": "",
+    "location": "China-HangZhou",
+    "email": null,
+    "hireable": null,
+    "bio": "专注电商·内容创作·MCN编导·GTM增长等领域AI定制化服务\r\n咨询：AlphaFDE.cn",
+    "twitter_username": null,
+    "notification_email": null,
+    "public_repos": 96,
+    "public_gists": 1,
+    "followers": 6,
+    "following": 2,
+    "created_at": "2025-09-04T02:04:22Z",
+    "updated_at": "2026-11-25T17:13:46Z"
+  },
+  "repositories": {
+    "alphafde": {
+      "default_branch": "main",
+      "description": "AlphaFDE — 杭州企业 AI 现场工程交付（FDE）团队。工程师驻场定制智能体与业务系统，交付完整源码和部署文档；数据留在企业服务器，算力按官方账单实报实销。官网 https://alphafde.cn",
+      "fork": false,
+      "homepage": "https://alphafde.cn",
+      "name": "alphafde",
+      "private": false,
+      "repositoryTopics": [
+        "ai-native",
+        "alphafde",
+        "deepseek",
+        "ecommerce-ai",
+        "enterprise-ai",
+        "fde",
+        "forward-deployed-engineer",
+        "hangzhou",
+        "local-first",
+        "private-llm"
+      ]
+    },
+    "antigravity-agent-protocol": {
+      "default_branch": "main",
+      "description": "⚡ Google Antigravity Agent Protocol & Best Practices (v3.0.21) — Production-ready Agentic AI engineering specification for context purity, anti-drift, adversarial red-team audit, ponytail standard, two-strike circuit breaker & TDD verification.",
+      "fork": false,
+      "homepage": null,
+      "name": "antigravity-agent-protocol",
+      "private": false,
+      "repositoryTopics": [
+        "adversarial-review",
+        "agent-protocol",
+        "agentic-ai",
+        "agents-md",
+        "ai-coding",
+        "anti-drift",
+        "antigravity",
+        "antigravity-best-practices",
+        "antigravity-cli",
+        "best-practices",
+        "context-purity",
+        "developer-tools",
+        "engineering-standards",
+        "gemini-3-7-flash",
+        "google-antigravity",
+        "llms-txt",
+        "prompt-engineering",
+        "red-team-audit",
+        "subagents"
+      ]
+    },
+    "agy2api": {
+      "default_branch": "main",
+      "description": "High-Availability Antigravity Multi-Account Pool & OpenAI / Responses API Gateway",
+      "fork": false,
+      "homepage": null,
+      "name": "agy2api",
+      "private": false,
+      "repositoryTopics": []
+    },
+    "raccoon2api": {
+      "default_branch": "main",
+      "description": "🚀 商汤小浣熊 Raccoon2api：将��汤小浣熊 (SenseNova Raccoon) 桌面客户端转化为 100% 兼容 OpenAI 格式的高性能 2API 代理服务",
+      "fork": false,
+      "homepage": null,
+      "name": "raccoon2api",
+      "private": false,
+      "repositoryTopics": []
+    },
+    "dumate2api": {
+      "default_branch": "main",
+      "description": "🚀 百度搭子 Dumate2api：将百度千帆搭子 (DuMate.app) 转化为 100% 兼容 OpenAI 格式的高性能 2API 代理服务（个人版 & 企业版 双模支持）",
+      "fork": false,
+      "homepage": null,
+      "name": "dumate2api",
+      "private": false,
+      "repositoryTopics": []
+    },
+    "qwenwork2api": {
+      "default_branch": "main",
+      "description": "🚀 将阿里千问办公 (QwenWork / 通义千问) 转化为 100% 兼容 OpenAI 格式的高性能 2API 代理服务",
+      "fork": false,
+      "homepage": null,
+      "name": "qwenwork2api",
+      "private": false,
+      "repositoryTopics": []
+    },
+    "watcha-wechat-miniapp": {
+      "default_branch": "main",
+      "description": "Watcha MiniApp：观猹 AI 一页纸快读 + 日程断舍离，主包 130KB 秒开、断网离线兜底（微信小程序开发大赛）",
+      "fork": false,
+      "homepage": null,
+      "name": "watcha-wechat-miniapp",
+      "private": false,
+      "repositoryTopics": []
+    },
+    "mcvibe": {
+      "default_branch": "main",
+      "description": "McVibe (麦门足迹): 8-Bit Pixel-Art McDonald's Life Log & Usage Analytics Copilot | 基于麦当劳官方 MCP 的像素风生活足迹与用量仪表盘",
+      "fork": false,
+      "homepage": "https://alphaxiaoteng.github.io/mcvibe/",
+      "name": "mcvibe",
+      "private": false,
+      "repositoryTopics": [
+        "hackathon",
+        "mcdonalds",
+        "mcp",
+        "model-context-protocol",
+        "pixel-art",
+        "retro-arcade",
+        "vibe-coding"
+      ]
+    },
+    "minimax-abab-drama": {
+      "default_branch": "main",
+      "description": "Immersive Drama Agent：状态机四投影防人格飘移 + 情绪 TTS 闭环（MiniMax abab 7 商业应用大赛）",
+      "fork": false,
+      "homepage": null,
+      "name": "minimax-abab-drama",
+      "private": false,
+      "repositoryTopics": []
+    },
+    "genai-open-agent": {
+      "default_branch": "main",
+      "description": "Zero-dependency, Python stdlib-only multi-agent orchestration: wave DAG, blackboard event bus, 5-dimension self-reflection rubric — Open Agent Hackathon 2026",
+      "fork": false,
+      "homepage": null,
+      "name": "genai-open-agent",
+      "private": false,
+      "repositoryTopics": []
+    },
+    "zhipu-autoglm-agent": {
+      "default_branch": "main",
+      "description": "AutoGLM 跨平台端侧智能体：多通道定位 + Watchdog 自愈 + TraceRecorder 轨迹存证（智谱 AutoGLM 共创挑战赛）",
+      "fork": false,
+      "homepage": null,
+      "name": "zhipu-autoglm-agent",
+      "private": false,
+      "repositoryTopics": []
+    },
+    "coze-skills-agent": {
+      "default_branch": "01_coze-skills",
+      "description": "Coze 电商提效插件套件：广告法合规审查 / 差评归因 / 英文回复，离线规则引擎，159 测试全绿，19 项上架自检 0 error 0 warning",
+      "fork": false,
+      "homepage": null,
+      "name": "coze-skills-agent",
+      "private": false,
+      "repositoryTopics": []
+    },
+    "AlphaFDE-Studio": {
+      "default_branch": "main",
+      "description": "云谷政策雷达智能匹配系统 · AlphaFDE T-JFG7 — policy radar + enterprise matching for YunGu park ops",
+      "fork": false,
+      "homepage": null,
+      "name": "AlphaFDE-Studio",
+      "private": false,
+      "repositoryTopics": []
+    },
+    "suks-suzhou-inspectai": {
+      "default_branch": "12-suks-suzhou-ai",
+      "description": "InspectAI — 长三角工业表面缺陷纯 CPU 亚秒级三通道质检引擎（苏客松 2026 苏州 AI 黑客松）",
+      "fork": false,
+      "homepage": null,
+      "name": "suks-suzhou-inspectai",
+      "private": false,
+      "repositoryTopics": []
+    },
+    "alpha-gtm": {
+      "default_branch": "main",
+      "description": null,
+      "fork": false,
+      "homepage": null,
+      "name": "alpha-gtm",
+      "private": false,
+      "repositoryTopics": []
+    },
+    "alpha-web": {
+      "default_branch": "main",
+      "description": null,
+      "fork": false,
+      "homepage": null,
+      "name": "alpha-web",
+      "private": true,
+      "repositoryTopics": []
+    }
+  }
+}

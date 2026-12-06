@@ -34,7 +34,7 @@
 | :--- | :--- | :--- | :---: |
 | **AlphaFDE** | `主要项目`<br>`Flagship` | 解决企业大模型落地脱离业务场景的痛点，通过 FDE 驻场交付与 ANC 框架打通商业化智能体闭环。 | [![Official Site](https://img.shields.io/badge/Website-alphafde.cn-58A6FF?style=flat-square&logo=googlechrome&logoColor=white)](https://alphafde.cn) |
 | **OpenChatCut** | `参与开源项目`<br>`Contributor` | 解决传统视频剪辑时间线繁琐问题，参与核心开发探索 LLM + MCP + Remotion 结合，实现“对话即剪辑”的 AI 视频工作流。 | [![GitHub Stars](https://img.shields.io/badge/Open_Source-0xsline%2FOpenChatCut-181717?style=flat-square&logo=github)](https://github.com/0xsline/OpenChatCut) |
-| **n8n & AI Workflows** | `生产级 Agent`<br>`Automation` | 消除新媒体运营与电商业务中高频机械重复劳动，搭建全自动数据监控、爆款拆解与多模态自动化闭环。 | [![Repo](https://img.shields.io/badge/Workflows-n8n__AI-EA4B71?style=flat-square&logo=n8n&logoColor=white)](https://github.com/AlphaFDE) |
+| **AlphaFDE 产品系列** | `开源与产品矩阵`<br>`FDE Series` | 聚焦新媒体、电商与外贸业务落地，沉淀 [alpha-gtm](https://github.com/Alpha-FDE/alpha-gtm)、[yunguserver](https://github.com/Alpha-FDE/yunguserver)、[aicut](https://github.com/Alpha-FDE/aicut) 等全系列 FDE 开源与产品工具。 | [![Alpha-FDE Series](https://img.shields.io/badge/Alpha--FDE-Product_Series-181717?style=flat-square&logo=github)](https://github.com/Alpha-FDE) |
 
 </div>
 
